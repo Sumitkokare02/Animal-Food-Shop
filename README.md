@@ -1,1 +1,1 @@
-this is dashbord
+this is dashboard
